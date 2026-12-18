@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JSON in JavaScript</title>
+</head>
+
+<body>
+
+    <h1>JSON Example</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        let student = {
+
+            name: "Rahul",
+            age: 15,
+            course: "JavaScript"
+
+        };
+
+        // Object to JSON
+        let jsonData = JSON.stringify(student);
+
+        // JSON to Object
+        let newStudent = JSON.parse(jsonData);
+
+        document.getElementById("output").innerHTML =
+
+            "JSON Data: " + jsonData +
+            "<br><br>Student Name: " + newStudent.name +
+            "<br>Student Age: " + newStudent.age +
+            "<br>Course: " + newStudent.course;
+
+    </script>
+
+</body>
+
+</html>
